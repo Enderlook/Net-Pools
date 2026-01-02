@@ -7,7 +7,7 @@ namespace Enderlook.Pools;
 /// Represent a pooled value.<br/>
 /// When <see cref="IDisposable.Dispose"/> is executed, the value is returned to the pool.
 /// </summary>
-/// <remarks>This type doesn't provide any double-dipose, default value or use after dispose safety.<br/>
+/// <remarks>This type doesn't provide any double-dispose, default value or use after dispose safety.<br/>
 /// This is to ensure the highest performance of the type.<br/><br/>
 /// Users must ensure:
 /// <list type="bullet">
