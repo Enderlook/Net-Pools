@@ -24,7 +24,7 @@ T>
 
         // If the type is a value type, we require additional logic for exchange as it's not atomic,
         // And depending if it's managed, unmanaged or requires disposing, we must also use additional logics,
-        // to clear GC references and ensure trimed elements are disposed correctly.
+        // to clear GC references and ensure trimmed elements are disposed correctly.
 
         // TODO: Add special support for atomic value types?
 
