@@ -2,7 +2,11 @@
 
 ## WIP
 
+## v0.5.1
+
 - Fix documentation typos and improve it.
+- Add support for .NET 11.
+- Add Docfx documentation.
 
 ## v0.5.0
 
